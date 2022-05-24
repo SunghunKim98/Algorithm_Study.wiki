@@ -10,7 +10,6 @@
 :-|:-
 PGS_43165 | [링크](https://programmers.co.kr/learn/courses/30/lessons/43165)  
 BOJ_1012 | [링크](https://www.acmicpc.net/problem/1012)  
-BOJ_1260 | [링크](https://www.acmicpc.net/problem/1260)  
 
 ## Second week
 
@@ -22,7 +21,7 @@ BOJ_1260 | [링크](https://www.acmicpc.net/problem/1260)
 
 문제 번호 | link
 :-|:-
-
+BOJ_1260 | [링크](https://www.acmicpc.net/problem/1260)  
 
 
 ## 참고자료  
