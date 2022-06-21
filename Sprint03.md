@@ -8,6 +8,9 @@
 
 문제 번호 | link
 :-|:-
+
+# 아직 정해지지 않음.
+
 PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/43165)  
 BOJ_xx | [링크](https://www.acmicpc.net/problem/1012)  
 BOJ_xx | [링크](https://www.acmicpc.net/problem/1260)  
@@ -20,6 +23,7 @@ BOJ_xx | [링크](https://www.acmicpc.net/problem/1260)
 
 ## 문제
 
+# 아직 정해지지 않음.
 문제 번호 | link
 :-|:-
 PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/43165)  
