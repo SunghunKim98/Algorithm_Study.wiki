@@ -13,15 +13,7 @@ BOJ_1012 | [링크](https://www.acmicpc.net/problem/1012)
 
 ## Second week
 
-- 주제: DFS와 BFS
-- 기간: 22.05.30 - 22.06.05
-- 참여자: 김성훈, 김민수, 조민수, 김경원
-
-## 문제
-
-문제 번호 | link
-:-|:-
-BOJ_1260 | [링크](https://www.acmicpc.net/problem/1260)  
+시험기간으로 생략
 
 
 ## 참고자료  
