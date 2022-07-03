@@ -1,38 +1,48 @@
 ## First week
 
-- 주제: DFS와 BFS
-- 기간: 22.06.xx - 22.06.xx
-- 참여자: 김성훈, 김민수, 조민수, 김경원
+- 주제: 해시 + DFS와 BFS
+- 기간: 22.07.04 - 22.07.10
+- 참여자: 김성훈, 김민수, 조민수, 김경원, 계다현
 
 ## 문제
 
 문제 번호 | link
 :-|:-
+PGS_42576 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42576)  
+PGS_42577 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42577)  
+PGS_42578 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42578)  
+PGS_42579 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42579)  
+BOJ_2644 | [링크](https://www.acmicpc.net/problem/2644)  
+BOJ_2667 | [링크](https://www.acmicpc.net/problem/2667)  
 
-# 아직 정해지지 않음.
 
-PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/43165)  
-BOJ_xx | [링크](https://www.acmicpc.net/problem/1012)  
-BOJ_xx | [링크](https://www.acmicpc.net/problem/1260)  
+<br/>      
+
 
 ## Second week
 
-- 주제: DFS와 BFS
-- 기간: 22.0x.xx - 22.xx.xx
-- 참여자: 김성훈, 김민수, 조민수, 김경원
+- 주제: 정렬 + DFS와 BFS
+- 기간: 22.07.11 - 22.07.17
+- 참여자: 김성훈, 김민수, 조민수, 김경원, 계다현
 
 ## 문제
 
-# 아직 정해지지 않음.
 문제 번호 | link
 :-|:-
-PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/43165)  
-BOJ_xx | [링크](https://www.acmicpc.net/problem/1012)  
-BOJ_xx | [링크](https://www.acmicpc.net/problem/1260)  
+PGS_42748 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42748)  
+PGS_42746 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42746)  
+PGS_42747 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42747)  
+BOJ_2206 | [링크](https://www.acmicpc.net/problem/2206)  
+BOJ_1707 | [링크](https://www.acmicpc.net/problem/1707)  
+BOJ_1697 | [링크](https://www.acmicpc.net/problem/1697)  
+BOJ_1520 | [링크](https://www.acmicpc.net/problem/1520)  
 
+<br/>
 
 ## 참고자료  
 
+PGS_해시: https://programmers.co.kr/learn/courses/30/parts/12077  
+PGS_정렬: https://programmers.co.kr/learn/courses/30/parts/12198  
 BOJ_DFS: https://solved.ac/problems/tags/dfs  
 BOJ_BFS: https://solved.ac/problems/tags/bfs  
 PGS: https://programmers.co.kr/learn/courses/30/parts/12421  
