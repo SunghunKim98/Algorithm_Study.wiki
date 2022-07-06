@@ -21,7 +21,7 @@ BOJ_2667 | [링크](https://www.acmicpc.net/problem/2667)
 
 ## Second week
 
-- 주제: 정렬 + DFS와 BFS
+- 주제: SQL + DFS와 BFS
 - 기간: 22.07.11 - 22.07.17
 - 참여자: 김성훈, 김민수, 조민수, 김경원, 계다현
 
@@ -29,9 +29,10 @@ BOJ_2667 | [링크](https://www.acmicpc.net/problem/2667)
 
 문제 번호 | link
 :-|:-
-PGS_42748 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42748)  
-PGS_42746 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42746)  
-PGS_42747 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42747)  
+PGS_59042 | [링크](https://programmers.co.kr/learn/courses/30/lessons/59042)  
+PGS_59043 | [링크](https://programmers.co.kr/learn/courses/30/lessons/59043)  
+PGS_59040 | [링크](https://programmers.co.kr/learn/courses/30/lessons/59040)  
+PGS_59041 | [링크](https://programmers.co.kr/learn/courses/30/lessons/59041)  
 BOJ_2206 | [링크](https://www.acmicpc.net/problem/2206)  
 BOJ_1707 | [링크](https://www.acmicpc.net/problem/1707)  
 BOJ_1697 | [링크](https://www.acmicpc.net/problem/1697)  
