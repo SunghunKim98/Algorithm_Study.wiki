@@ -40,6 +40,13 @@ BOJ_1520 | [링크](https://www.acmicpc.net/problem/1520)
 
 <br/>
 
+### 오프라인 문제풀이  
+#### [22.07.12]
+https://school.programmers.co.kr/learn/courses/30/lessons/12977  
+https://school.programmers.co.kr/learn/courses/30/lessons/42888  
+
+<br/>
+
 ## 참고자료  
 
 PGS_해시: https://programmers.co.kr/learn/courses/30/parts/12077  
