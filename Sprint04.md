@@ -1,27 +1,33 @@
 ## First week
 
-- 주제: DFS와 BFS
-- 기간: 22.06.xx - 22.06.xx
-- 참여자: 김성훈, 김민수, 조민수, 김경원
+- 주제: 여러 가지 혼합
+- 기간: 22.07.18 - 22.07.24
+- 참여자: 김성훈, 김민수, 조민수, 김경원, 계다현
 
 ## 문제
 
 문제 번호 | link
 :-|:-
-PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/43165)  
-BOJ_xx | [링크](https://www.acmicpc.net/problem/1012)  
-BOJ_xx | [링크](https://www.acmicpc.net/problem/1260)  
+PGS_42747 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42747)  
+PGS_1844 | [링크](https://programmers.co.kr/learn/courses/30/lessons/1844)  
+PGS_84512 | [링크](https://programmers.co.kr/learn/courses/30/lessons/84512)  
+PGS_87694 | [링크](https://programmers.co.kr/learn/courses/30/lessons/87694)  
+PGS_42746 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42746)  
+PGS_42861 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42861)  
+PGS_42883 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42883)  
+
 
 ## Second week
 
 - 주제: DFS와 BFS
-- 기간: 22.0x.xx - 22.xx.xx
-- 참여자: 김성훈, 김민수, 조민수, 김경원
+- 기간: 22.07.25 - 22.07.31
+- 참여자: 김성훈, 김민수, 조민수, 김경원, 계다현
 
 ## 문제
 
 문제 번호 | link
 :-|:-
+<미정>
 PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/43165)  
 BOJ_xx | [링크](https://www.acmicpc.net/problem/1012)  
 BOJ_xx | [링크](https://www.acmicpc.net/problem/1260)  
