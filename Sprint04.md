@@ -16,6 +16,10 @@ PGS_42746 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42746)
 PGS_42861 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42861)  
 PGS_42883 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42883)  
 
+<실시간 문제 풀이>  
+**[22.07.21]**  
+https://school.programmers.co.kr/learn/courses/30/lessons/17677  
+https://school.programmers.co.kr/learn/courses/30/lessons/42890  
 
 ## Second week
 
