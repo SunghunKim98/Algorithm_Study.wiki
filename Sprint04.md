@@ -19,11 +19,10 @@ PGS_42883 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42883)
 <실시간 문제 풀이>  
 **[22.07.21]**  
 https://school.programmers.co.kr/learn/courses/30/lessons/17677  
-https://school.programmers.co.kr/learn/courses/30/lessons/42890  
 
 ## Second week
 
-- 주제: DFS와 BFS
+- 주제: 여러 가지 혼합
 - 기간: 22.07.25 - 22.07.31
 - 참여자: 김성훈, 김민수, 조민수, 김경원, 계다현
 
@@ -31,11 +30,16 @@ https://school.programmers.co.kr/learn/courses/30/lessons/42890
 
 문제 번호 | link
 :-|:-
-<미정>
-PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/43165)  
-BOJ_xx | [링크](https://www.acmicpc.net/problem/1012)  
-BOJ_xx | [링크](https://www.acmicpc.net/problem/1260)  
+BOJ_1987 | [링크](https://www.acmicpc.net/problem/1987)  
+BOJ_1389 | [링크](https://www.acmicpc.net/problem/1389)  
+PGS_42626 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42626)  
+BOJ_2583 | [링크](https://www.acmicpc.net/problem/2583)  
+BOJ_1926 | [링크](https://www.acmicpc.net/problem/1926)  
+PGS_49189 | [링크](https://programmers.co.kr/learn/courses/30/lessons/49189)  
 
+<실시간 문제 풀이>  
+**[22.07.26]**  
+https://school.programmers.co.kr/learn/courses/30/lessons/42890  
 
 ## 참고자료  
 
