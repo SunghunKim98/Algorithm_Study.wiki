@@ -20,6 +20,9 @@ PGS_42883 | [링크](https://programmers.co.kr/learn/courses/30/lessons/42883)
 **[22.07.21]**  
 https://school.programmers.co.kr/learn/courses/30/lessons/17677  
 
+[벌금자]  
+경원 - 과제 미제출  
+
 ## Second week
 
 - 주제: 여러 가지 혼합
