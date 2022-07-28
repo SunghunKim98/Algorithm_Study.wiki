@@ -41,7 +41,7 @@ BOJ_1926 | [링크](https://www.acmicpc.net/problem/1926)
 PGS_49189 | [링크](https://programmers.co.kr/learn/courses/30/lessons/49189)  
 
 <실시간 문제 풀이>  
-**[22.07.26]**  
+**[22.07.28]**  
 https://school.programmers.co.kr/learn/courses/30/lessons/42890  
 
 ## 참고자료  
