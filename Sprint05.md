@@ -17,7 +17,9 @@ PGS_87946 | [링크](https://programmers.co.kr/learn/courses/30/lessons/87946)
 
 
 <실시간 문제 풀이>  
-**[]**  
+**[
+https://school.programmers.co.kr/learn/courses/30/lessons/60059
+]**  
 
 
 ## Second week
