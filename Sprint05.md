@@ -38,7 +38,7 @@ BOJ_2108 | [링크](https://www.acmicpc.net/problem/2108)
 BOJ_2304 | [링크](https://www.acmicpc.net/problem/2304)  
 
 <실시간 문제 풀이>  
-**[]**  
+[https://school.programmers.co.kr/learn/courses/30/lessons/72412]
 
 
 ## 참고자료  
