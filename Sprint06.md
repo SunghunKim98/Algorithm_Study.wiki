@@ -6,7 +6,7 @@
 
 ## 문제
 
-문제 번호 | link
+이름 |문제 번호 | link
 :-|:-|:-
 김민수|PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/12906)  
 김경원|PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/42584)  
