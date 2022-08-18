@@ -8,7 +8,7 @@
 
 이름 |문제 번호 | link
 :-|:-|:-
-김민수|PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/12906)  
+김민수|KAKAO | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/60058)  
 김경원|BOJ_4386 | [링크](https://www.acmicpc.net/problem/4386)  
 계다현|BOJ_1655 | [링크](https://www.acmicpc.net/problem/1655)  
 조민수|PGS_xx | [링크](https://programmers.co.kr/learn/courses/30/lessons/42584)  
