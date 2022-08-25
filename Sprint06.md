@@ -26,6 +26,7 @@
 
 ## 문제
 문제 번호 | link
+:-|:-
 실버
 BOJ_1463 | [링크](https://www.acmicpc.net/problem/1463)  
 BOJ_11726 | [링크](https://www.acmicpc.net/problem/11726)  
