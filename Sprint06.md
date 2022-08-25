@@ -25,15 +25,12 @@
 - 참여자: 김민수, 조민수, 김경원, 계다현
 
 ## 문제
-##실버
 문제 번호 | link
-:-|:-
+실버
 BOJ_1463 | [링크](https://www.acmicpc.net/problem/1463)  
 BOJ_11726 | [링크](https://www.acmicpc.net/problem/11726)  
 BOJ_11727 | [링크](https://www.acmicpc.net/problem/11727)  
-##골드
-문제 번호 | link
-:-|:-
+골드
 BOJ_10942 | [링크](https://www.acmicpc.net/problem/10942)  
 BOJ_11066 | [링크](https://www.acmicpc.net/problem/11066)    
 
