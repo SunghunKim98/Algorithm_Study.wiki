@@ -31,7 +31,7 @@
 김민수|KAKAO | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/60058)  
 김경원|BOJ_4386 | [링크](https://www.acmicpc.net/problem/4386)  
 계다현|BOJ_1655 | [링크](https://www.acmicpc.net/problem/1655)  
-조민수|BOJ_2805 | [링크](https://www.acmicpc.net/problem/2805)    
+조민수|BOJ_2805 | [링크](https://www.acmicpc.net/problem/1463)    
 
 <실시간 문제 풀이>  
 **[]**  
