@@ -28,10 +28,11 @@
 
 문제 번호 | link
 :-|:-
-김민수|KAKAO | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/60058)  
-김경원|BOJ_4386 | [링크](https://www.acmicpc.net/problem/4386)  
-계다현|BOJ_1655 | [링크](https://www.acmicpc.net/problem/1655)  
-조민수|BOJ_2805 | [링크](https://www.acmicpc.net/problem/1463)    
+BOJ_1463 | [링크](https://www.acmicpc.net/problem/1463)  
+BOJ_11726 | [링크](https://www.acmicpc.net/problem/11726)  
+BOJ_11727 | [링크](https://www.acmicpc.net/problem/11727)  
+BOJ_10942 | [링크](https://www.acmicpc.net/problem/10942)  
+BOJ_10942 | [링크](https://www.acmicpc.net/problem/11066)    
 
 <실시간 문제 풀이>  
 **[]**  
