@@ -1,0 +1,25 @@
+## First week
+
+- 주제: 다이나믹 프로그래밍 (DP)
+- 기간: 22.09.01 - 22.09.08
+- 참여자: 김민수, 조민수, 김경원, 계다현
+## 문제
+제목 | 문제 번호 | link
+:-|:-|:-
+실버
+카드 구매하기 |BOJ_11052 | [링크] https://www.acmicpc.net/problem/11052
+1, 2, 3 더하기 5|BOJ_15990 | [링크] https://www.acmicpc.net/problem/15990
+쉬운 계단 수|BOJ_10844 | [링크] https://www.acmicpc.net/problem/10844
+골드
+ | [링크]
+ | [링크]
+
+<실시간 문제 풀이>  
+**[]**  
+
+
+## 참고자료  
+
+BOJ_DFS: https://solved.ac/problems/tags/dfs  
+BOJ_BFS: https://solved.ac/problems/tags/bfs  
+PGS: https://programmers.co.kr/learn/courses/30/parts/12421  
