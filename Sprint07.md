@@ -7,9 +7,9 @@
 제목 | 문제 번호 | link
 :-|:-|:-
 실버
-카드 구매하기 |BOJ_11052 | [링크] (https://www.acmicpc.net/problem/11052)
-1, 2, 3 더하기 5|BOJ_15990 | [링크] (https://www.acmicpc.net/problem/15990)
-쉬운 계단 수|BOJ_10844 | [링크] (https://www.acmicpc.net/problem/10844)
+카드 구매하기 |BOJ_11052 | [링크](https://www.acmicpc.net/problem/11052)
+1, 2, 3 더하기 5|BOJ_15990 | [링크](https://www.acmicpc.net/problem/15990)
+쉬운 계단 수|BOJ_10844 | [링크](https://www.acmicpc.net/problem/10844)
 골드
  | [링크]
  | [링크]
