@@ -11,8 +11,7 @@
 1, 2, 3 더하기 5|BOJ_15990 | [링크](https://www.acmicpc.net/problem/15990)
 쉬운 계단 수|BOJ_10844 | [링크](https://www.acmicpc.net/problem/10844)
 골드
- | [링크]
- | [링크]
+합분해 | BOJ_2225 | [링크](https://www.acmicpc.net/problem/2225)
 
 <실시간 문제 풀이>  
 **[]**  
