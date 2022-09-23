@@ -12,6 +12,7 @@
 부분수열의 합 |BOJ_14225 | [링크](https://www.acmicpc.net/problem/14225)
 골드
 종이 조각 | BOJ_14391 | [링크](https://www.acmicpc.net/problem/14391)
+가르침 | BOJ_14225 | [링크](https://www.acmicpc.net/problem/14225)
 
 
 ## 참고자료  
