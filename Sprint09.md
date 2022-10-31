@@ -8,13 +8,14 @@
 제목 | 문제 번호 | link
 :-|:-|:-
 섬의 개수 | BOJ_4968 | [링크](https://www.acmicpc.net/problem/4963)
-섬의 개수 | BOJ_4968 | [링크](https://www.acmicpc.net/problem/4963)
-섬의 개수 | BOJ_4968 | [링크](https://www.acmicpc.net/problem/4963)
+- | BOJ_ | [링크](#)
+- | BOJ_ | [링크](#)
 
 골드
-섬의 개수 | BOJ_4968 | [링크](https://www.acmicpc.net/problem/4963)
-섬의 개수 | BOJ_4968 | [링크](https://www.acmicpc.net/problem/4963)
-섬의 개수 | BOJ_4968 | [링크](https://www.acmicpc.net/problem/4963)
+:-|:-|:-
+- | BOJ_ | [링크](#)
+- | BOJ_ | [링크](#)
+- | BOJ_ | [링크](#)
 
 
 ## 참고자료  
