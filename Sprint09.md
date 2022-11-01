@@ -9,7 +9,7 @@
 :-|:-|:-
 섬의 개수 | BOJ_4968 | [링크](https://www.acmicpc.net/problem/4963)
 계단 오르기 | BOJ_2579 | [링크](https://www.acmicpc.net/problem/2579)
-3 | BOJ_ | [링크](#)
+맥주 마시면서 걸어가기 | BOJ_9205 | [링크](https://www.acmicpc.net/problem/9205)
 
 골드
 제목 | 문제 번호 | link
