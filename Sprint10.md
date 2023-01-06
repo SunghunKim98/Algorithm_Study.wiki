@@ -29,6 +29,7 @@
 :-|:-|:-
 단어 뒤집기2 | BOJ_17413 | [링크](https://www.acmicpc.net/problem/17413)
 쇠막대기 | BOJ_10799 | [링크](https://www.acmicpc.net/problem/10799)
+
 골드
 제목 | 문제 번호 | link
 :-|:-|:-
