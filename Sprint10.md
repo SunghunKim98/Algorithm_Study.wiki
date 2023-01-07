@@ -40,4 +40,5 @@
 골드
 제목 | 문제 | link
 :-|:-|:-
-미로 탈출 명령어| [2023 KAKAO BLIND RECRUITMENT]| [링크](https://school.programmers.co.kr/learn/courses/30/lessons/150365)
+이모티콘 할인행사| LV2 [2023 KAKAO BLIND RECRUITMENT]| [링크](https://school.programmers.co.kr/learn/courses/30/lessons/150368)
+미로 탈출 명령어| LV3 [2023 KAKAO BLIND RECRUITMENT]| [링크](https://school.programmers.co.kr/learn/courses/30/lessons/150365)
