@@ -37,8 +37,4 @@
 오등큰수 | BOJ_17299 | [링크](https://www.acmicpc.net/problem/17299)
 
 ## 참고자료  
-
-BOJ_DFS: https://solved.ac/problems/tags/dfs  
-BOJ_BFS: https://solved.ac/problems/tags/bfs  
-PGS: https://programmers.co.kr/learn/courses/30/parts/12421  
-https://patiencelee.tistory.com/m/1072
+[링크](https://school.programmers.co.kr/learn/courses/30/lessons/150365)
