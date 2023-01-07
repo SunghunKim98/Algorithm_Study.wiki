@@ -36,5 +36,8 @@
 오큰수 | BOJ_17298 | [링크](https://www.acmicpc.net/problem/17298)
 오등큰수 | BOJ_17299 | [링크](https://www.acmicpc.net/problem/17299)
 
-## 참고자료  
-[링크](https://school.programmers.co.kr/learn/courses/30/lessons/150365)
+실시간 풀이
+골드
+제목 | 문제 | link
+:-|:-|:-
+미로 탈출 명령어| [2023 KAKAO BLIND RECRUITMENT]| [링크](https://school.programmers.co.kr/learn/courses/30/lessons/150365)
