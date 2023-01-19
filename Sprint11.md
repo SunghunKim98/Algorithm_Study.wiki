@@ -35,6 +35,7 @@
 :-|:-|:-
 기타레슨 | BOJ_2343 | [링크](https://www.acmicpc.net/problem/2343)
 랜선 자르기 | BOJ_1654 | [링크](https://www.acmicpc.net/problem/1654)
+
 골드
 제목 | 문제 번호 | link
 :-|:-|:-
