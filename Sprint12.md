@@ -9,7 +9,7 @@
 :-|:-|:-
 숫자카드 2 | BOJ_10816 | [링크](https://www.acmicpc.net/problem/10816)
 종이의 개수 | BOJ_1780 | [링크](https://www.acmicpc.net/problem/1780)
-하노이 탑 이동 | BOJ_11729 | [링크](https://www.acmicpc.net/problem/11729)
+하노이 탑 이동 순서| BOJ_11729 | [링크](https://www.acmicpc.net/problem/11729)
 
 골드
 제목 | 문제 번호 | link
