@@ -20,5 +20,5 @@
 실시간 풀이
 제목 | 문제 번호 | link
 :-|:-|:-
-숫자변환하기 | LV2 | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/154538)
-뒤에있는 큰 수 찾기 | LV2 | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/154539)
+숫자 변환하기 | LV2 | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/154538)
+뒤에 있는 큰 수 찾기 | LV2 | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/154539)
