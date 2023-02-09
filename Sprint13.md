@@ -11,6 +11,7 @@
 요세푸스 | BOJ_1158 | [링크](https://www.acmicpc.net/problem/1158)
 후위 표기식2 | BOJ_1935 | [링크](https://www.acmicpc.net/problem/1935)
 숨바꼭질 | BOJ_17087 | [링크](https://www.acmicpc.net/problem/17087)
+
 골드
 제목 | 문제 번호 | link
 :-|:-|:-
@@ -20,5 +21,5 @@
 실시간 풀이
 제목 | 문제 번호 | link
 :-|:-|:-
-둘만의 암호 | LV1 | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/155652)
-표현 가능한 이진트리 | LV3| [링크] (https://school.programmers.co.kr/learn/courses/30/lessons/150367)
+둘만의 암호 | Lv1 | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/155652)
+표현 가능한 이진트리 | Lv3 | [링크](https://school.programmers.co.kr/learn/courses/30/lessons/150367)
